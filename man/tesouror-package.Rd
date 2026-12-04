@@ -32,6 +32,7 @@ Authors:
   \item Tiago Pereira \email{tiago.pereira@tesouro.gov.br}
   \item Fernando Barbalho \email{fbarbalho@gmail.com}
   \item Júlia Nascimento Barreto \email{juliabarreto@gd.seplag.pe.gov.br} (\href{https://orcid.org/0009-0004-2851-7770}{ORCID})
+  \item Hortênsia Nunes Braz de Oliveira \email{hortensia.nunes@condepefidem.pe.gov.br} (\href{https://orcid.org/0009-0002-3638-7211}{ORCID})
 }
 
 }
