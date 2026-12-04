@@ -4,6 +4,8 @@
 
 ## tesouror 0.3.2
 
+CRAN release: 2026-10-29
+
 ### New `tidy_rreo()` topics: `"balanco"` (Anexo 01) and `"resultado"` (Anexo 06)
 
 - The layout table gained a `cod_conta_match` column: a rule can now
